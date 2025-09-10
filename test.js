@@ -2,3 +2,5 @@
 const button = "Added a button";
 console.log(button);
 
+const login = "Added a login page";
+console.log(login);
